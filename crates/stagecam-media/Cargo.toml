@@ -1,0 +1,19 @@
+[package]
+name = "stagecam-media"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ffmpeg-sidecar = "2.1"
+image.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+sha2.workspace = true
+stagecam-schema.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile = "3.14"

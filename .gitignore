@@ -1,0 +1,20 @@
+# Rust & Tauri
+target/
+src-tauri/target/
+*.rs.bk
+
+# Node & Frontend
+node_modules/
+dist/
+.vite/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.env
+.env.local
+
+# Signing keys (NEVER commit private keys!)
+*.key
+tauri.key

@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/stagecam-schema",
+    "crates/stagecam-media",
+    "crates/stagecam-vision",
+    "crates/stagecam-render",
+    "crates/stagecam-vcam",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+parking_lot = "0.12"
+rand = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2.0"
+tokio = { version = "1.42", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.11", features = ["v4", "serde"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+stagecam-schema = { path = "crates/stagecam-schema" }
+stagecam-media = { path = "crates/stagecam-media" }
+stagecam-vision = { path = "crates/stagecam-vision" }
+stagecam-render = { path = "crates/stagecam-render" }
+stagecam-vcam = { path = "crates/stagecam-vcam" }
