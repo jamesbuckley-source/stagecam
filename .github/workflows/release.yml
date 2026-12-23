@@ -49,7 +49,7 @@ jobs:
         with:
           tagName: v__VERSION__
           releaseName: "StageCam v__VERSION__"
-          releaseBody: "See release notes below. Existing StageCam installs will auto-update from this release via `latest.json`."
-          releaseDraft: true
+          releaseBody: "Cross-platform macOS (Apple Silicon & Intel) and Windows x64 installers for StageCam Studio. Existing installs auto-update from this release via `latest.json`."
+          releaseDraft: false
           prerelease: false
           args: ${{ matrix.args }}
